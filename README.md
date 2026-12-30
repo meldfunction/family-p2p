@@ -1,3 +1,5 @@
+**Created:** 17 January 2026 · **Last edited:** 28 April 2026
+
 ```markdown
 # Family P2P
 A decentralized family platform.
